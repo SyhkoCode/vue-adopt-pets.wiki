@@ -15,12 +15,40 @@ Para a deteção de _code smells_ é necessário utilizar um conjunto de métric
 projeto Java.
 
 ##  [Que métricas são usadas?](#metricas)
-* **[LOC_method]** - número de linhas de código do método 
-* **[CYCLO_method]** - complexidade ciclomática do método 
-* **[NOM_class]** - número de métodos por classe 
-* **[LOC_class]** - número de linhas de código da classe 
-* **[WMC_class]** - complexidade ciclomática da classe 
+<table role="table">
+<thead>
+ <tr>
+<th>
+Métricas</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+ <tr>
+<td><b><code>LOC_method</code></b></td>
+<td>número de linhas de código do método </td>
+</tr>
+ <tr>
+<td><b><code>CYCLO_method</code></b></td>
+<td>complexidade ciclomática do método </td>
+</tr>
+ <tr>
+<td><b><code>NOM_class</code></b></td>
+<td>número de métodos por classe </td>
+</tr>
+ <tr>
+<td><b><code>LOC_class</code></b></td>
+<td>número de linhas de código da classe</td>
+</tr>
+ <tr>
+<td><b><code>WMC_class</code></b></td>
+<td>complexidade ciclomática da classe 
+</td>
+</tr>
+</tbody>
+</table>
 
 Iremos considerar que, sempre que o valor de
 uma métrica ou conjunto de métricas ultrapassar um determinado limite, estamos na presença de um sintoma de
 defeito de desenho de software (_code smell_).
+
