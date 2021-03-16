@@ -1,9 +1,14 @@
 ![Logo](https://i.ibb.co/dMjfvhz/image.png)
-1. [O que é o CodeQualityAssessor e para que serve?](https://github.com/SyhkoCode/vue-adopt-pets/wiki#what)
+1. [O que é o CodeQualityAssessor e para que serve?](#what)
 
 Bem-vindo à Wiki do CodeQualityAssessor!
+[create an anchor](#anchors-in-markdown)
 
-##  [O que é o CodeQualityAssessor e para que serve?](https://github.com/SyhkoCode/vue-adopt-pets/wiki#what)
+(#anchors-in-markdown)
+
+
+
+##  [O que é o CodeQualityAssessor e para que serve?](#what)
 A aplicação CodeQualityAssessor tem como objetivo auxiliar as equipas de desenvolvimento de software na
 deteção de defeitos de código. Estes defeitos de código não são bugs (pois não impedem a execução do software),
 mas sim representam violações das boas práticas na implementação do software e dificultam a manutenção e
