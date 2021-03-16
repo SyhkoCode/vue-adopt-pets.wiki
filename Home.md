@@ -23,4 +23,4 @@ projeto Java.
 
 Iremos considerar que, sempre que o valor de
 uma métrica ou conjunto de métricas ultrapassar um determinado limite, estamos na presença de um sintoma de
-defeito de desenho de software (code smell).
+defeito de desenho de software (_code smell_).
