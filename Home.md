@@ -7,7 +7,7 @@ Bem-vindo à Wiki do CodeQualityAssessor!
 (#anchors-in-markdown)
 
 
-
+<a name="what">aaa</a>
 ##  [O que é o CodeQualityAssessor e para que serve?](#what)
 A aplicação CodeQualityAssessor tem como objetivo auxiliar as equipas de desenvolvimento de software na
 deteção de defeitos de código. Estes defeitos de código não são bugs (pois não impedem a execução do software),
