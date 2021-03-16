@@ -1,19 +1,15 @@
 ![Logo](https://i.ibb.co/dMjfvhz/image.png)
 1. [O que é o CodeQualityAssessor e para que serve?](#what)
+2. [O que são Code Smells?](#smells)
 
-Bem-vindo à Wiki do CodeQualityAssessor!
-[create an anchor](#anchors-in-markdown)
-
-(#anchors-in-markdown)
-
-
-<a name="what">aaa</a>
 ##  [O que é o CodeQualityAssessor e para que serve?](#what)
 A aplicação CodeQualityAssessor tem como objetivo auxiliar as equipas de desenvolvimento de software na
-deteção de defeitos de código. Estes defeitos de código não são bugs (pois não impedem a execução do software),
+**deteção de defeitos de código**. Estes defeitos de código não são bugs (pois não impedem a execução do software),
 mas sim representam violações das boas práticas na implementação do software e dificultam a manutenção e
 evolução do software por parte das equipas de desenvolvimento.
-Estes defeitos são designados na área de engenharia de software por code smells (cheiros no código).
+
+##  [O que são Code Smells?](#smells)
+Estes defeitos são designados na área de engenharia de software por _code smells_ (cheiros no código).
 Para a deteção de code smells é necessário utilizar um conjunto de métricas extraídas sobre o código fonte de um
 projeto Java, nomeadamente, número de linhas de código do método [LOC_method], complexidade ciclomática do
 método [CYCLO_method], número de métodos por classe [NOM_class], número de linhas de código da classe
