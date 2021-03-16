@@ -1,3 +1,3 @@
-![Logo](https://ibb.co/sRbg4BM)
+![Logo](https://i.ibb.co/dMjfvhz/image.png)
 
 Bem-vindo à Wiki do CodeQualityAssessor!
